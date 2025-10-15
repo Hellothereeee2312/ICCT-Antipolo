@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICCT Antipolo Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div class="login-page" id="login-page">
+        <div class="login-container">
+            <div class="login-header">
+                <h1>ICCT Antipolo Student Portal</h1>
+                <p>Sign in to access your student dashboard</p>
+            </div>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="student-id">Student ID / Email</label>
+                    <input type="text" id="student-id" placeholder="Enter your student ID or email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="login-btn">Log In</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard" id="dashboard">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images.png" alt="ICCT" class="logo-img">
+                <h2><span class="icct">ICCT</span> <span class="portal"> ANTIPOLO</span></h2>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-page="dashboard-page">Dashboard</a>
+                <a href="#" class="nav-link" data-page="academics-page">Academics</a>
+                <a href="#" class="nav-link" data-page="profile-page">Profile</a>
+                <a href="#" class="nav-link" data-page="announcements-page">Announcements</a>
+                <a href="#" class="nav-link" data-page="finance-page">Finance</a>
+                <a href="#" class="nav-link" data-page="schedule-page">Schedule</a>
+                <a href="#" class="nav-link" data-page="documents-page">Documents</a>
+                <a href="#" class="nav-link" data-page="help-page">Help</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="nav-right">
+                <button class="dark-mode-toggle" id="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="notification">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="user-profile">
+                    <div class="user-avatar">JV</div>
+                    <div class="user-name">John Vhincent Mark Reyes</div>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#" class="nav-link active" data-page="dashboard-page">Dashboard</a>
+            <a href="#" class="nav-link" data-page="academics-page">Academics</a>
+            <a href="#" class="nav-link" data-page="profile-page">Profile</a>
+            <a href="#" class="nav-link" data-page="announcements-page">Announcements</a>
+            <a href="#" class="nav-link" data-page="finance-page">Finance</a>
+            <a href="#" class="nav-link" data-page="schedule-page">Schedule</a>
+            <a href="#" class="nav-link" data-page="documents-page">Documents</a>
+            <a href="#" class="nav-link" data-page="help-page">Help</a>
+        </div>
+
+        <!-- Page Content -->
+        <div class="container">
+            <!-- Dashboard Page -->
+            <div class="page active" id="dashboard-page">
+                <div class="page-header">
+                    <h1>Welcome back, John Vhincent Mark Reyes 👋</h1>
+                    <p>Here's your academic overview for today</p>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Current Section</div>
+                            <div class="card-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">LFAU411A075</div>
+                        <div class="card-description">4th Year - BS Information Technology</div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Professor</div>
+                            <div class="card-icon">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">Mr. Chiong</div>
+                        <div class="card-description">Primary Advisor</div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Enrolled Subjects</div>
+                            <div class="card-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">4</div>
+                        <div class="card-description">This Semester</div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Total Units</div>
+                            <div class="card-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                        </div>
+                        <div class="card-value">18</div>
+                        <div class="card-description">Units Enrolled</div>
+                    </div>
+                </div>
+                
+                <!-- Finance Section on Dashboard -->
+                <div class="finance-summary" style="margin-bottom: 2rem;">
+                    <div class="finance-card">
+                        <h3>Total Tuition</h3>
+                        <div class="finance-amount">₱45,000</div>
+                        <p>For Semester 2, AY 2023-2024</p>
+                    </div>
+                    
+                    <div class="finance-card">
+                        <h3>Paid Amount</h3>
+                        <div class="finance-amount">₱30,000</div>
+                        <p>Last payment: April 15, 2023</p>
+                    </div>
+                    
+                    <div class="finance-card">
+                        <h3>Remaining Balance</h3>
+                        <div class="finance-amount">₱15,000</div>
+                        <p>Due by May 30, 2023</p>
+                    </div>
+                    
+                    <div class="finance-card">
+                        <h3>Payment Progress</h3>
+                        <div class="finance-progress">
+                            <div class="progress-circle">
+                                <div class="progress-text">67%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Payments Panel -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-title">Recent Payments</div>
+                        <a href="#" class="panel-link" data-page="finance-page">View All</a>
+                    </div>
+                    <div class="panel-content">
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Tuition Fee Payment</h4>
+                                <p>Second installment for Semester 2</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">April 15, 2023</div>
+                                <div class="finance-amount">₱15,000</div>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Tuition Fee Payment</h4>
+                                <p>First installment for Semester 2</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">February 10, 2023</div>
+                                <div class="finance-amount">₱15,000</div>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Miscellaneous Fees</h4>
+                                <p>Laboratory and library fees</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">January 25, 2023</div>
+                                <div class="finance-amount">₱2,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="progress-container">
+                    <div class="progress-header">
+                        <div class="progress-title">Course Progress</div>
+                        <div class="progress-value">75% Complete</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Combined Academics & Grades Page -->
+            <div class="page" id="academics-page">
+                <div class="page-header">
+                    <h1>Academics</h1>
+                    <p>Manage your enrollment, view subjects, and track your academic performance</p>
+                </div>
+                
+                <div class="academics-container">
+                    <!-- Enrollment Status Section -->
+                    <div class="academics-section">
+                        <div class="section-header">
+                            <h2>Enrollment Status</h2>
+                            <div class="section-actions">
+                                <button class="btn btn-primary" id="add-subject-btn">
+                                    <i class="fas fa-plus"></i> Add Subject
+                                </button>
+                                <button class="btn btn-secondary" id="view-offerings-btn">
+                                    <i class="fas fa-search"></i> Browse Courses
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="enrollment-status">
+                            <div class="status-card">
+                                <div class="status-header">
+                                    <h3>Current Enrollment</h3>
+                                    <span class="badge badge-update">Active</span>
+                                </div>
+                                <div class="status-content">
+                                    <div class="status-item">
+                                        <div class="status-label">Semester</div>
+                                        <div class="status-value">2nd Semester, AY 2023-2024</div>
+                                    </div>
+                                    <div class="status-item">
+                                        <div class="status-label">Enrollment Period</div>
+                                        <div class="status-value">January 15 - February 10, 2024</div>
+                                    </div>
+                                    <div class="status-item">
+                                        <div class="status-label">Status</div>
+                                        <div class="status-value">Enrolled</div>
+                                    </div>
+                                    <div class="status-item">
+                                        <div class="status-label">Last Updated</div>
+                                        <div class="status-value">January 20, 2024</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="enrollment-summary">
+                                <div class="summary-card">
+                                    <h3>Enrollment Summary</h3>
+                                    <div class="summary-item">
+                                        <div class="summary-label">Total Units</div>
+                                        <div class="summary-value">12</div>
+                                    </div>
+                                    <div class="summary-item">
+                                        <div class="summary-label">Total Subjects</div>
+                                        <div class="summary-value">4</div>
+                                    </div>
+                                    <div class="summary-item">
+                                        <div class="summary-label">Estimated Tuition</div>
+                                        <div class="summary-value">₱30,000</div>
+                                    </div>
+                                    <div class="summary-actions">
+                                        <button class="btn btn-primary" id="finalize-enrollment-btn">Finalize Enrollment</button>
+                                        <button class="btn btn-secondary" id="save-draft-btn">Save as Draft</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Current Enrollment Section -->
+                    <div class="academics-section">
+                        <div class="section-header">
+                            <h2>Current Enrollment</h2>
+                            <span class="badge badge-update">4 Subjects</span>
+                        </div>
+                        
+                        <div class="enrollment-list">
+                            <div class="list-item">
+                                <div class="list-item-content">
+                                    <h4>LFAU411A075 - Web Development</h4>
+                                    <p>3 Units | Prof. Rodriguez | Mon, 9:00 AM - 11:00 AM | Room 402</p>
+                                </div>
+                                <div class="list-item-meta">
+                                    <div class="date">Added Jan 15, 2024</div>
+                                    <button class="btn-remove" data-subject="LFAU411A075">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="list-item">
+                                <div class="list-item-content">
+                                    <h4>LFAU411B076 - Database Management</h4>
+                                    <p>3 Units | Prof. Santos | Tue, 1:00 PM - 3:00 PM | Room 305</p>
+                                </div>
+                                <div class="list-item-meta">
+                                    <div class="date">Added Jan 15, 2024</div>
+                                    <button class="btn-remove" data-subject="LFAU411B076">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="list-item">
+                                <div class="list-item-content">
+                                    <h4>LFAU411C077 - Software Engineering</h4>
+                                    <p>3 Units | Prof. Garcia | Wed, 10:00 AM - 12:00 PM | Room 201</p>
+                                </div>
+                                <div class="list-item-meta">
+                                    <div class="date">Added Jan 15, 2024</div>
+                                    <button class="btn-remove" data-subject="LFAU411C077">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="list-item">
+                                <div class="list-item-content">
+                                    <h4>LFAU411D078 - Mobile Application Development</h4>
+                                    <p>3 Units | Prof. Lim | Thu, 2:00 PM - 4:00 PM | Room 315</p>
+                                </div>
+                                <div class="list-item-meta">
+                                    <div class="date">Added Jan 15, 2024</div>
+                                    <button class="btn-remove" data-subject="LFAU411D078">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academic Performance Section -->
+                    <div class="academics-section">
+                        <div class="section-header">
+                            <h2>Academic Performance</h2>
+                            <div class="section-actions">
+                                <button class="btn btn-primary" id="download-report-btn">
+                                    <i class="fas fa-download"></i> Download Report Card
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- GPA Progress -->
+                        <div class="progress-container" style="margin-bottom: 2rem;">
+                            <div class="progress-header">
+                                <div class="progress-title">Current GPA</div>
+                                <div class="progress-value">3.75 / 4.00</div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 94%;"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Grades Table -->
+                        <div class="grades-container">
+                            <table class="grades-table">
+                                <thead>
+                                    <tr>
+                                        <th>Subject Code</th>
+                                        <th>Description</th>
+                                        <th>Midterm</th>
+                                        <th>Final</th>
+                                        <th>Remarks</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>LFAU411A075</td>
+                                        <td>Web Development</td>
+                                        <td>88</td>
+                                        <td>92</td>
+                                        <td>Passed</td>
+                                    </tr>
+                                    <tr>
+                                        <td>LFAU411B076</td>
+                                        <td>Database Management</td>
+                                        <td>85</td>
+                                        <td>89</td>
+                                        <td>Passed</td>
+                                    </tr>
+                                    <tr>
+                                        <td>LFAU411C077</td>
+                                        <td>Software Engineering</td>
+                                        <td>90</td>
+                                        <td>87</td>
+                                        <td>Passed</td>
+                                    </tr>
+                                    <tr>
+                                        <td>LFAU411D078</td>
+                                        <td>Mobile Application Development</td>
+                                        <td>86</td>
+                                        <td>91</td>
+                                        <td>Passed</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- All Subjects Section -->
+                    <div class="academics-section">
+                        <div class="section-header">
+                            <h2>All Subjects</h2>
+                            <p class="section-description">Browse your subjects by academic year</p>
+                        </div>
+                        
+                        <div class="accordion active">
+                            <div class="accordion-header">
+                                <div class="accordion-title">4th Year Subjects</div>
+                                <div class="accordion-icon">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="subjects-grid">
+                                    <div class="subject-card" data-subject="LFAU411A075">
+                                        <div class="subject-code">LFAU411A075</div>
+                                        <div class="subject-name">Web Development</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Rodriguez</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-clock"></i>
+                                                <span>Mon, 9:00 AM - 11:00 AM</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Room 402</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="subject-card" data-subject="LFAU411B076">
+                                        <div class="subject-code">LFAU411B076</div>
+                                        <div class="subject-name">Database Management</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Santos</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-clock"></i>
+                                                <span>Tue, 1:00 PM - 3:00 PM</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Room 305</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="subject-card" data-subject="LFAU411C077">
+                                        <div class="subject-code">LFAU411C077</div>
+                                        <div class="subject-name">Software Engineering</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Garcia</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-clock"></i>
+                                                <span>Wed, 10:00 AM - 12:00 PM</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Room 201</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="subject-card" data-subject="LFAU411D078">
+                                        <div class="subject-code">LFAU411D078</div>
+                                        <div class="subject-name">Mobile Application Development</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Lim</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-clock"></i>
+                                                <span>Thu, 2:00 PM - 4:00 PM</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Room 315</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion">
+                            <div class="accordion-header">
+                                <div class="accordion-title">3rd Year Subjects</div>
+                                <div class="accordion-icon">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="subjects-grid">
+                                    <div class="subject-card">
+                                        <div class="subject-code">LFAU311E078</div>
+                                        <div class="subject-name">Data Structures and Algorithms</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Cruz</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="subject-card">
+                                        <div class="subject-code">LFAU311F079</div>
+                                        <div class="subject-name">Operating Systems</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Reyes</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion">
+                            <div class="accordion-header">
+                                <div class="accordion-title">2nd Year Subjects</div>
+                                <div class="accordion-icon">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="subjects-grid">
+                                    <div class="subject-card">
+                                        <div class="subject-code">LFAU211A004</div>
+                                        <div class="subject-name">Object-Oriented Programming</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Tan</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion">
+                            <div class="accordion-header">
+                                <div class="accordion-title">1st Year Subjects</div>
+                                <div class="accordion-icon">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="subjects-grid">
+                                    <div class="subject-card">
+                                        <div class="subject-code">LFAU111M006</div>
+                                        <div class="subject-name">Introduction to Programming</div>
+                                        <div class="subject-details">
+                                            <div class="subject-detail">
+                                                <i class="fas fa-user-tie"></i>
+                                                <span>Prof. Lopez</span>
+                                            </div>
+                                            <div class="subject-detail">
+                                                <i class="fas fa-cube"></i>
+                                                <span>3 Units</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Profile Page -->
+            <div class="page" id="profile-page">
+                <div class="page-header">
+                    <h1>Your Profile</h1>
+                    <p>Manage your personal information and account settings</p>
+                </div>
+                
+                <div class="profile-container">
+                    <div class="profile-card">
+                        <div class="profile-avatar">JM</div>
+                        <div class="profile-name">John Vhincent Mark Reyes</div>
+                        <div class="profile-course">BS Information Technology</div>
+                        
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <div class="info-label">Student ID</div>
+                                <div class="info-value">2021-00123</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Year & Section</div>
+                                <div class="info-value">4th Year - LFAU411A075</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Email</div>
+                                <div class="info-value">jvmark.reyes@student.edu</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Contact</div>
+                                <div class="info-value">+63 912 345 6789</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Address</div>
+                                <div class="info-value">Manila, Philippines</div>
+                            </div>
+                        </div>
+                        
+                        <div class="profile-actions">
+                            <button class="btn btn-primary" id="edit-profile-btn">Edit Profile</button>
+                            <button class="btn btn-secondary" id="change-password-btn">Change Password</button>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-card">
+                        <h3>Academic Information</h3>
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <div class="info-label">College</div>
+                                <div class="info-value">College of Computer Studies</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Program</div>
+                                <div class="info-value">BS Information Technology</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Academic Status</div>
+                                <div class="info-value">Regular</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Admission Date</div>
+                                <div class="info-value">August 2021</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Expected Graduation</div>
+                                <div class="info-value">June 2025</div>
+                            </div>
+                        </div>
+                        
+                        <h3 style="margin-top: 1.5rem;">Emergency Contact</h3>
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <div class="info-label">Name</div>
+                                <div class="info-value">Maria Reyes</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Relationship</div>
+                                <div class="info-value">Mother</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Contact</div>
+                                <div class="info-value">+63 917 123 4567</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Announcements Page -->
+            <div class="page" id="announcements-page">
+                <div class="page-header">
+                    <h1>Announcements</h1>
+                    <p>Stay updated with the latest news and events</p>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Final Examination Schedule</div>
+                            <span class="badge badge-update">Update</span>
+                        </div>
+                        <div class="card-description">
+                            The final examination schedule for this semester has been released. Please check your student portal for your specific schedule.
+                        </div>
+                        <div class="card-value" style="font-size: 0.9rem; margin-top: 1rem;">
+                            <i class="far fa-calendar"></i> May 15, 2023
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Graduation Ceremony</div>
+                            <span class="badge badge-event">Event</span>
+                        </div>
+                        <div class="card-description">
+                            Important information for graduating students about the ceremony. Rehearsals will be held on June 5, 2023.
+                        </div>
+                        <div class="card-value" style="font-size: 0.9rem; margin-top: 1rem;">
+                            <i class="far fa-calendar"></i> May 10, 2023
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Tuition Fee Payment</div>
+                            <span class="badge badge-reminder">Reminder</span>
+                        </div>
+                        <div class="card-description">
+                            Reminder for students to settle their tuition fees before the deadline on May 30, 2023 to avoid penalties.
+                        </div>
+                        <div class="card-value" style="font-size: 0.9rem; margin-top: 1rem;">
+                            <i class="far fa-calendar"></i> May 5, 2023
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Library Extended Hours</div>
+                            <span class="badge badge-update">Update</span>
+                        </div>
+                        <div class="card-description">
+                            The library will have extended operating hours during finals week, open until 10:00 PM from May 20-27.
+                        </div>
+                        <div class="card-value" style="font-size: 0.9rem; margin-top: 1rem;">
+                            <i class="far fa-calendar"></i> April 28, 2023
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Career Fair 2023</div>
+                            <span class="badge badge-event">Event</span>
+                        </div>
+                        <div class="card-description">
+                            Annual Career Fair will be held on June 15, 2023. Over 50 companies will be participating. Register now!
+                        </div>
+                        <div class="card-value" style="font-size: 0.9rem; margin-top: 1rem;">
+                            <i class="far fa-calendar"></i> April 20, 2023
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Scholarship Applications</div>
+                            <span class="badge badge-reminder">Reminder</span>
+                        </div>
+                        <div class="card-description">
+                            Scholarship applications for the next academic year are now open. Deadline for submission is May 31, 2023.
+                        </div>
+                        <div class="card-value" style="font-size: 0.9rem; margin-top: 1rem;">
+                            <i class="far fa-calendar"></i> April 15, 2023
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Finance Page -->
+            <div class="page" id="finance-page">
+                <div class="page-header">
+                    <h1>Finance</h1>
+                    <p>Manage your tuition fees and payments</p>
+                </div>
+                
+                <div class="finance-summary">
+                    <div class="finance-card">
+                        <h3>Total Tuition</h3>
+                        <div class="finance-amount">₱45,000</div>
+                        <p>For Semester 2, AY 2023-2024</p>
+                    </div>
+                    
+                    <div class="finance-card">
+                        <h3>Paid Amount</h3>
+                        <div class="finance-amount">₱30,000</div>
+                        <p>Last payment: April 15, 2023</p>
+                    </div>
+                    
+                    <div class="finance-card">
+                        <h3>Remaining Balance</h3>
+                        <div class="finance-amount">₱15,000</div>
+                        <p>Due by May 30, 2023</p>
+                    </div>
+                    
+                    <div class="finance-card">
+                        <h3>Payment Progress</h3>
+                        <div class="finance-progress">
+                            <div class="progress-circle">
+                                <div class="progress-text">67%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-title">Payment History</div>
+                        <button class="btn btn-primary" id="pay-now-btn">Pay Now</button>
+                    </div>
+                    <div class="panel-content">
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Tuition Fee Payment</h4>
+                                <p>Second installment for Semester 2</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">April 15, 2023</div>
+                                <div class="finance-amount">₱15,000</div>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Tuition Fee Payment</h4>
+                                <p>First installment for Semester 2</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">February 10, 2023</div>
+                                <div class="finance-amount">₱15,000</div>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Miscellaneous Fees</h4>
+                                <p>Laboratory and library fees</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">January 25, 2023</div>
+                                <div class="finance-amount">₱2,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Schedule Page -->
+            <div class="page" id="schedule-page">
+                <div class="page-header">
+                    <h1>Class Schedule</h1>
+                    <p>View your weekly class schedule</p>
+                </div>
+                
+                <div class="schedule-container">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Monday</th>
+                                <th>Tuesday</th>
+                                <th>Wednesday</th>
+                                <th>Thursday</th>
+                                <th>Friday</th>
+                                <th>Saturday</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>8:00 - 9:00</td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td>LFAU411D078<br>Room 315</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>9:00 - 10:00</td>
+                                <td>LFAU411A075<br>Room 402</td>
+                                <td></td>
+                                <td>LFAU411C077<br>Room 201</td>
+                                <td></td>
+                                <td>LFAU411D078<br>Room 315</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>10:00 - 11:00</td>
+                                <td>LFAU411A075<br>Room 402</td>
+                                <td></td>
+                                <td>LFAU411C077<br>Room 201</td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>11:00 - 12:00</td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>1:00 - 2:00</td>
+                                <td></td>
+                                <td>LFAU411B076<br>Room 305</td>
+                                <td></td>
+                                <td>LFAU411D078<br>Room 315</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>2:00 - 3:00</td>
+                                <td></td>
+                                <td>LFAU411B076<br>Room 305</td>
+                                <td></td>
+                                <td>LFAU411D078<br>Room 315</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>3:00 - 4:00</td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="schedule-actions">
+                    <button class="btn btn-primary" id="download-schedule-btn">
+                        <i class="fas fa-download"></i> Download Schedule (PDF)
+                    </button>
+                    <button class="btn btn-secondary" id="sync-calendar-btn">
+                        <i class="fas fa-calendar-plus"></i> Sync to Calendar
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Documents Page -->
+            <div class="page" id="documents-page">
+                <div class="page-header">
+                    <h1>Documents</h1>
+                    <p>Request and manage your academic documents</p>
+                </div>
+                
+                <div class="documents-grid">
+                    <div class="document-card">
+                        <div class="document-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="document-title">Transcript of Records</div>
+                        <div class="document-description">
+                            Official record of your academic performance including all courses taken and grades received.
+                        </div>
+                        <div class="form-group">
+                            <select class="document-purpose">
+                                <option>Select Purpose</option>
+                                <option>Further Studies</option>
+                                <option>Employment</option>
+                                <option>Scholarship</option>
+                                <option>Personal Copy</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary document-request-btn" data-document="Transcript of Records">Submit Request</button>
+                    </div>
+                    
+                    <div class="document-card">
+                        <div class="document-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="document-title">Good Moral Certificate</div>
+                        <div class="document-description">
+                            Certification of good moral character and conduct during your enrollment at the university.
+                        </div>
+                        <div class="form-group">
+                            <select class="document-purpose">
+                                <option>Select Purpose</option>
+                                <option>Further Studies</option>
+                                <option>Employment</option>
+                                <option>Scholarship</option>
+                                <option>Personal Copy</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary document-request-btn" data-document="Good Moral Certificate">Submit Request</button>
+                    </div>
+                    
+                    <div class="document-card">
+                        <div class="document-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <div class="document-title">Enrollment Verification</div>
+                        <div class="document-description">
+                            Official verification of your current enrollment status at the university.
+                        </div>
+                        <div class="form-group">
+                            <select class="document-purpose">
+                                <option>Select Purpose</option>
+                                <option>Further Studies</option>
+                                <option>Employment</option>
+                                <option>Scholarship</option>
+                                <option>Personal Copy</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary document-request-btn" data-document="Enrollment Verification">Submit Request</button>
+                    </div>
+                </div>
+                
+                <div class="panel" style="margin-top: 2rem;">
+                    <div class="panel-header">
+                        <div class="panel-title">Request History</div>
+                    </div>
+                    <div class="panel-content">
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Transcript of Records</h4>
+                                <p>Requested for employment purposes</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">April 10, 2023</div>
+                                <span class="badge badge-update">Approved</span>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Good Moral Certificate</h4>
+                                <p>Requested for scholarship application</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">March 25, 2023</div>
+                                <span class="badge badge-event">Released</span>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-item-content">
+                                <h4>Enrollment Verification</h4>
+                                <p>Requested for bank loan application</p>
+                            </div>
+                            <div class="list-item-meta">
+                                <div class="date">February 15, 2023</div>
+                                <span class="badge badge-reminder">Pending</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Help Page -->
+            <div class="page" id="help-page">
+                <div class="page-header">
+                    <h1>Help & Support</h1>
+                    <p>Get assistance with any issues or questions</p>
+                </div>
+                
+                <div class="help-container">
+                    <div class="contact-form">
+                        <h3>Contact Support</h3>
+                        <form id="support-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" placeholder="Enter subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" placeholder="Describe your issue or question" required style="width: 100%; padding: 0.8rem 1rem; border: 1px solid rgba(124, 58, 237, 0.2); border-radius: 8px; background-color: var(--card-bg); color: var(--text); font-size: 1rem; transition: var(--transition); resize: vertical;"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <div class="faq-container">
+                        <h3>Frequently Asked Questions</h3>
+                        <div class="faq-item active">
+                            <div class="faq-question">
+                                How do I reset my password?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                You can reset your password by clicking on the "Forgot Password" link on the login page. You will receive an email with instructions to reset your password.
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How can I view my grades?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                You can view your grades by navigating to the "Academics & Grades" section in the main navigation. Your grades will be displayed in a table format with midterm and final grades for each subject.
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How do I request official documents?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                You can request official documents such as Transcript of Records, Good Moral Certificate, and Enrollment Verification through the "Documents" section. Select the document you need, choose the purpose, and submit your request.
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Where can I find my class schedule?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                Your class schedule is available in the "Schedule" section. It displays your weekly timetable with all your classes, including time, day, and room assignments.
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How do I pay my tuition fees?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                You can view your tuition fees and make payments through the "Finance" section. The system shows your total tuition, paid amount, remaining balance, and payment history.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Subject Detail Modal -->
+    <div class="modal" id="subject-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title" id="modal-subject-title">Subject Details</div>
+                <button class="modal-close" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-content">
+                <!-- Content will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Course Offerings Modal -->
+    <div class="modal" id="course-offerings-modal">
+        <!-- Content will be dynamically inserted -->
+    </div>
+    
+    <!-- Enrollment Success Modal -->
+    <div class="modal" id="enrollment-success-modal">
+        <!-- Content will be dynamically inserted -->
+    </div>
+    
+    <!-- Message Sent Modal -->
+    <div class="modal" id="message-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Message Sent</div>
+                <button class="modal-close" id="message-modal-close">&times;</button>
+            </div>
+            <p>Your message has been sent successfully! Our support team will get back to you within 24 hours.</p>
+            <button class="btn btn-primary" id="message-ok-btn" style="margin-top: 1rem; width: 100%;">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
